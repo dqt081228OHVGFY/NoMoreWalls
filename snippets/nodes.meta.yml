@@ -791,16 +791,6 @@ proxies:
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: 🇺🇸US-🚀@VPNine1
-  obfs: salamander
-  obfs-password: salamander
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: true
-  sni: portal-702s5.tokmods.top
-  tls: false
-  type: hysteria2
 - name: 🚹97@v2ray_configs_pools
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
@@ -847,7 +837,7 @@ proxies:
   sni: fiproxy1.lockdwn.com
   tls: false
   type: hysteria2
-- name: '@v2ray_phoenix'
+- name: '@EXPRESSVPN_420'
   obfs: salamander
   obfs-password: ovhugc2itg9w5jyx
   password: 71rv8razg7dylovi
@@ -867,22 +857,6 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
-- name: 🇰🇷KR-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 3.36.109.24
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '@VPsave'
-  password: 8b1faf91-b14b-49fb-8b48-5e836d1969ce
-  port: 51000
-  server: 192.9.179.140
-  skip-cert-verify: true
-  sni: cn.cremedelamer.com
-  tls: false
-  type: hysteria2
 - name: '@OutlineReleasedKey #2'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
@@ -900,13 +874,6 @@ proxies:
   tls: false
   type: hysteria2
 - name: '@OutlineReleasedKey #4'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.38
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #5'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: pl.alderfield.apruxdomain.xyz
@@ -915,7 +882,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #6'
+  name: '@OutlineReleasedKey #5'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: se-reserv.alderfield.apruxdomain.xyz
@@ -930,7 +897,7 @@ proxies:
   sni: docs.blog-forme.ru
   tls: false
   type: hysteria2
-- name: '@VPsave #1'
+- name: '@VPsave'
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
   port: 443
   server: 72.5.43.195
@@ -970,6 +937,15 @@ proxies:
   sni: de2.substituteme.space
   tls: false
   type: hysteria2
+- name: 'Channel : @Daily_Configs'
+  obfs: salamander
+  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
+  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
+  port: 8444
+  server: 82.27.2.201
+  sni: n-eu-oidh.amberfieldtech.com
+  tls: false
+  type: hysteria2
 - name: Telegram@vpnjey
   obfs: salamander
   obfs-password: Telegram@vpnjey
@@ -980,17 +956,17 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #1'
+- name: '@prrofile_purple | ViP ⚡'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
   port: 443
   server: 179.61.138.145
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #2'
+- name: 'Telegram@vpnjey #1'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VPNJEY
@@ -1000,7 +976,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #3'
+- name: 'Telegram@vpnjey #2'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VPNJEy
@@ -1010,7 +986,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #5'
+- name: 'Telegram@vpnjey #4'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VPNJey
@@ -1020,7 +996,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #7'
+- name: 'Telegram@vpnjey #6'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VpNJEy
@@ -1028,20 +1004,6 @@ proxies:
   server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 🕹️61@oneclickvpnkeys
-  password: a4b069f8-c87a-424a-a196-46743963f06c
-  port: 443
-  server: 89.40.70.197
-  sni: big2.cf-data-sync.ru
-  tls: false
-  type: hysteria2
-- name: 🕹️68@oneclickvpnkeys
-  password: a4b069f8-c87a-424a-a196-46743963f06c
-  port: 443
-  server: big2.cf-data-sync.ru
-  sni: big2.cf-data-sync.ru
   tls: false
   type: hysteria2
 - name: 🕹️3@oneclickvpnkeys
@@ -1095,7 +1057,7 @@ proxies:
   sni: vpn.local
   tls: false
   type: hysteria2
-- name: '@VPsave #2'
+- name: '@VPsave #1'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
@@ -1110,17 +1072,7 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: AhmadV2ray 🇫🇷
-  obfs: salamander
-  obfs-password: dh3z8n838utg9hi7
-  password: k2y7esks2d8om6bf
-  port: 443
-  server: 130.49.179.132
-  skip-cert-verify: false
-  sni: 130.49.179.132
-  tls: false
-  type: hysteria2
-- name: 'Channel : @Daily_Configs'
+- name: 'Channel : @Daily_Configs #1'
   obfs: salamander
   obfs-password: yrv38qwan34ik795
   password: mcfnc10qzs0jt5g5
@@ -1130,7 +1082,7 @@ proxies:
   sni: mahan.drag0n.ir
   tls: false
   type: hysteria2
-- name: 'Channel : @Daily_Configs #1'
+- name: 'Channel : @Daily_Configs #2'
   obfs: salamander
   obfs-password: yrv38qwan34ik795
   password: mcfnc10qzs0jt5g5
@@ -1160,7 +1112,7 @@ proxies:
   sni: 49.12.106.247
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #9'
+- name: 'Telegram@vpnjey #8'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEy
@@ -1170,7 +1122,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #11'
+- name: 'Telegram@vpnjey #10'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJey
@@ -1180,7 +1132,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #13'
+- name: 'Telegram@vpnjey #12'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJEy
@@ -1190,7 +1142,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #15'
+- name: 'Telegram@vpnjey #14'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJey
@@ -1200,7 +1152,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #17'
+- name: 'Telegram@vpnjey #16'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpnJey
@@ -1210,7 +1162,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #18'
+- name: 'Telegram@vpnjey #17'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpnjey
