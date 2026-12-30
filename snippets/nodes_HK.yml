@@ -27,3 +27,10 @@ proxies:
     headers:
       Host: snll667.pages.dev
     path: '%2F'
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰 香港|@ripaojiedian
+  password: '!!str 428873705822'
+  port: 30341
+  server: 34.150.88.71
+  type: ss
+  udp: true
